@@ -1,0 +1,590 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		390A11692E6A07FE00599D9D /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390A11682E6A07FE00599D9D /* AppConfig.swift */; };
+		390F35AE2E68CAF100F31C31 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35AD2E68CAF100F31C31 /* AppDelegate.swift */; };
+		390F35B02E68CAF100F31C31 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35AF2E68CAF100F31C31 /* SceneDelegate.swift */; };
+		390F35B52E68CAF100F31C31 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 390F35B42E68CAF100F31C31 /* Base */; };
+		390F35B72E68CAF200F31C31 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 390F35B62E68CAF200F31C31 /* Assets.xcassets */; };
+		390F35BA2E68CAF200F31C31 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 390F35B92E68CAF200F31C31 /* Base */; };
+		390F35C42E68CBB900F31C31 /* AuthViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35C32E68CBB900F31C31 /* AuthViewController.swift */; };
+		390F35C62E68CBC100F31C31 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35C52E68CBC100F31C31 /* AuthViewModel.swift */; };
+		390F35C92E68CBD600F31C31 /* GalleryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35C82E68CBD600F31C31 /* GalleryViewController.swift */; };
+		390F35CB2E68CBDF00F31C31 /* GalleryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35CA2E68CBDF00F31C31 /* GalleryViewModel.swift */; };
+		390F35CD2E68CBF800F31C31 /* PhotoCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35CC2E68CBF800F31C31 /* PhotoCell.swift */; };
+		390F35CF2E68CBFE00F31C31 /* PhotoDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35CE2E68CBFE00F31C31 /* PhotoDetailViewController.swift */; };
+		390F35D22E68CC1200F31C31 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35D12E68CC1200F31C31 /* ProfileViewController.swift */; };
+		390F35D82E68CD1100F31C31 /* PhotosAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35D72E68CD1100F31C31 /* PhotosAPI.swift */; };
+		390F35DB2E68CD2800F31C31 /* CoreDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35DA2E68CD2800F31C31 /* CoreDataStack.swift */; };
+		390F35DD2E68CD2E00F31C31 /* PhotoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35DC2E68CD2E00F31C31 /* PhotoRepository.swift */; };
+		390F35E02E68CD4300F31C31 /* ImageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35DF2E68CD4300F31C31 /* ImageStore.swift */; };
+		390F35E32E68CD6800F31C31 /* PixabayResponseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35E22E68CD6800F31C31 /* PixabayResponseModel.swift */; };
+		390F35E82E68CD8100F31C31 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35E72E68CD8100F31C31 /* AuthService.swift */; };
+		390F35EA2E68CD8700F31C31 /* Reachability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35E92E68CD8700F31C31 /* Reachability.swift */; };
+		390F35EE2E68CFBF00F31C31 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35ED2E68CFBF00F31C31 /* SplashViewController.swift */; };
+		390F35F02E68D04600F31C31 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F35EF2E68D04600F31C31 /* ProfileViewModel.swift */; };
+		39443D8E2E6988920010364F /* GalleryApp.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 39443D8C2E6988920010364F /* GalleryApp.xcdatamodeld */; };
+		3970BB7E2E68D5060035CA58 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 3970BB7D2E68D5060035CA58 /* GoogleSignIn */; };
+		3970BB802E68D5060035CA58 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 3970BB7F2E68D5060035CA58 /* GoogleSignInSwift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		390A11682E6A07FE00599D9D /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		390F35AA2E68CAF100F31C31 /* GalleryApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GalleryApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		390F35AD2E68CAF100F31C31 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		390F35AF2E68CAF100F31C31 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		390F35B42E68CAF100F31C31 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		390F35B62E68CAF200F31C31 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		390F35B92E68CAF200F31C31 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		390F35BB2E68CAF200F31C31 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		390F35C32E68CBB900F31C31 /* AuthViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewController.swift; sourceTree = "<group>"; };
+		390F35C52E68CBC100F31C31 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		390F35C82E68CBD600F31C31 /* GalleryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryViewController.swift; sourceTree = "<group>"; };
+		390F35CA2E68CBDF00F31C31 /* GalleryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryViewModel.swift; sourceTree = "<group>"; };
+		390F35CC2E68CBF800F31C31 /* PhotoCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoCell.swift; sourceTree = "<group>"; };
+		390F35CE2E68CBFE00F31C31 /* PhotoDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoDetailViewController.swift; sourceTree = "<group>"; };
+		390F35D12E68CC1200F31C31 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		390F35D72E68CD1100F31C31 /* PhotosAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotosAPI.swift; sourceTree = "<group>"; };
+		390F35DA2E68CD2800F31C31 /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+		390F35DC2E68CD2E00F31C31 /* PhotoRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoRepository.swift; sourceTree = "<group>"; };
+		390F35DF2E68CD4300F31C31 /* ImageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageStore.swift; sourceTree = "<group>"; };
+		390F35E22E68CD6800F31C31 /* PixabayResponseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixabayResponseModel.swift; sourceTree = "<group>"; };
+		390F35E72E68CD8100F31C31 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		390F35E92E68CD8700F31C31 /* Reachability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reachability.swift; sourceTree = "<group>"; };
+		390F35ED2E68CFBF00F31C31 /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
+		390F35EF2E68D04600F31C31 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		39443D8D2E6988920010364F /* PhotoEntity.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PhotoEntity.xcdatamodel; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		390F35A72E68CAF100F31C31 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3970BB7E2E68D5060035CA58 /* GoogleSignIn in Frameworks */,
+				3970BB802E68D5060035CA58 /* GoogleSignInSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		390F35A12E68CAF100F31C31 = {
+			isa = PBXGroup;
+			children = (
+				390F35AC2E68CAF100F31C31 /* GalleryApp */,
+				390F35AB2E68CAF100F31C31 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		390F35AB2E68CAF100F31C31 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				390F35AA2E68CAF100F31C31 /* GalleryApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		390F35AC2E68CAF100F31C31 /* GalleryApp */ = {
+			isa = PBXGroup;
+			children = (
+				39443D912E69A6D70010364F /* ViewModel */,
+				390F35EC2E68CDF500F31C31 /* Common */,
+				390F35E62E68CD7900F31C31 /* Services */,
+				390F35E12E68CD6000F31C31 /* Models */,
+				390F35D52E68CCF500F31C31 /* Data */,
+				390F35C12E68CBA000F31C31 /* View */,
+				390F35B62E68CAF200F31C31 /* Assets.xcassets */,
+				390F35B32E68CAF100F31C31 /* Main.storyboard */,
+				390F35B82E68CAF200F31C31 /* LaunchScreen.storyboard */,
+				390F35BB2E68CAF200F31C31 /* Info.plist */,
+				39443D8C2E6988920010364F /* GalleryApp.xcdatamodeld */,
+			);
+			path = GalleryApp;
+			sourceTree = "<group>";
+		};
+		390F35C12E68CBA000F31C31 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				390F35D02E68CC0800F31C31 /* Profile */,
+				390F35C72E68CBCC00F31C31 /* Gallery */,
+				390F35C22E68CBAC00F31C31 /* Auth */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		390F35C22E68CBAC00F31C31 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				390F35C32E68CBB900F31C31 /* AuthViewController.swift */,
+				390F35ED2E68CFBF00F31C31 /* SplashViewController.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		390F35C72E68CBCC00F31C31 /* Gallery */ = {
+			isa = PBXGroup;
+			children = (
+				390F35C82E68CBD600F31C31 /* GalleryViewController.swift */,
+				390F35CC2E68CBF800F31C31 /* PhotoCell.swift */,
+				390F35CE2E68CBFE00F31C31 /* PhotoDetailViewController.swift */,
+			);
+			path = Gallery;
+			sourceTree = "<group>";
+		};
+		390F35D02E68CC0800F31C31 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				390F35D12E68CC1200F31C31 /* ProfileViewController.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		390F35D52E68CCF500F31C31 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				390F35DE2E68CD3400F31C31 /* Storage */,
+				390F35D92E68CD1F00F31C31 /* Persistence */,
+				390F35D62E68CCFF00F31C31 /* Network */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		390F35D62E68CCFF00F31C31 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				390F35D72E68CD1100F31C31 /* PhotosAPI.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		390F35D92E68CD1F00F31C31 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				390F35DA2E68CD2800F31C31 /* CoreDataStack.swift */,
+				390F35DC2E68CD2E00F31C31 /* PhotoRepository.swift */,
+				390A11682E6A07FE00599D9D /* AppConfig.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		390F35DE2E68CD3400F31C31 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				390F35DF2E68CD4300F31C31 /* ImageStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		390F35E12E68CD6000F31C31 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				390F35E22E68CD6800F31C31 /* PixabayResponseModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		390F35E62E68CD7900F31C31 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				390F35E72E68CD8100F31C31 /* AuthService.swift */,
+				390F35E92E68CD8700F31C31 /* Reachability.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		390F35EC2E68CDF500F31C31 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				390F35AD2E68CAF100F31C31 /* AppDelegate.swift */,
+				390F35AF2E68CAF100F31C31 /* SceneDelegate.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		39443D912E69A6D70010364F /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				390F35C52E68CBC100F31C31 /* AuthViewModel.swift */,
+				390F35CA2E68CBDF00F31C31 /* GalleryViewModel.swift */,
+				390F35EF2E68D04600F31C31 /* ProfileViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		390F35A92E68CAF100F31C31 /* GalleryApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 390F35BE2E68CAF200F31C31 /* Build configuration list for PBXNativeTarget "GalleryApp" */;
+			buildPhases = (
+				390F35A62E68CAF100F31C31 /* Sources */,
+				390F35A72E68CAF100F31C31 /* Frameworks */,
+				390F35A82E68CAF100F31C31 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GalleryApp;
+			packageProductDependencies = (
+				3970BB7D2E68D5060035CA58 /* GoogleSignIn */,
+				3970BB7F2E68D5060035CA58 /* GoogleSignInSwift */,
+			);
+			productName = GalleryApp;
+			productReference = 390F35AA2E68CAF100F31C31 /* GalleryApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		390F35A22E68CAF100F31C31 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					390F35A92E68CAF100F31C31 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+				};
+			};
+			buildConfigurationList = 390F35A52E68CAF100F31C31 /* Build configuration list for PBXProject "GalleryApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 390F35A12E68CAF100F31C31;
+			packageReferences = (
+				3970BB7C2E68D5060035CA58 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
+			productRefGroup = 390F35AB2E68CAF100F31C31 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				390F35A92E68CAF100F31C31 /* GalleryApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		390F35A82E68CAF100F31C31 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				390F35B72E68CAF200F31C31 /* Assets.xcassets in Resources */,
+				390F35BA2E68CAF200F31C31 /* Base in Resources */,
+				390F35B52E68CAF100F31C31 /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		390F35A62E68CAF100F31C31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				390F35E32E68CD6800F31C31 /* PixabayResponseModel.swift in Sources */,
+				390A11692E6A07FE00599D9D /* AppConfig.swift in Sources */,
+				390F35DD2E68CD2E00F31C31 /* PhotoRepository.swift in Sources */,
+				390F35EA2E68CD8700F31C31 /* Reachability.swift in Sources */,
+				390F35C62E68CBC100F31C31 /* AuthViewModel.swift in Sources */,
+				390F35E82E68CD8100F31C31 /* AuthService.swift in Sources */,
+				390F35D82E68CD1100F31C31 /* PhotosAPI.swift in Sources */,
+				390F35CB2E68CBDF00F31C31 /* GalleryViewModel.swift in Sources */,
+				390F35D22E68CC1200F31C31 /* ProfileViewController.swift in Sources */,
+				390F35C42E68CBB900F31C31 /* AuthViewController.swift in Sources */,
+				390F35DB2E68CD2800F31C31 /* CoreDataStack.swift in Sources */,
+				390F35E02E68CD4300F31C31 /* ImageStore.swift in Sources */,
+				39443D8E2E6988920010364F /* GalleryApp.xcdatamodeld in Sources */,
+				390F35CD2E68CBF800F31C31 /* PhotoCell.swift in Sources */,
+				390F35C92E68CBD600F31C31 /* GalleryViewController.swift in Sources */,
+				390F35F02E68D04600F31C31 /* ProfileViewModel.swift in Sources */,
+				390F35EE2E68CFBF00F31C31 /* SplashViewController.swift in Sources */,
+				390F35CF2E68CBFE00F31C31 /* PhotoDetailViewController.swift in Sources */,
+				390F35AE2E68CAF100F31C31 /* AppDelegate.swift in Sources */,
+				390F35B02E68CAF100F31C31 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		390F35B32E68CAF100F31C31 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				390F35B42E68CAF100F31C31 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		390F35B82E68CAF200F31C31 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				390F35B92E68CAF200F31C31 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		390F35BC2E68CAF200F31C31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		390F35BD2E68CAF200F31C31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		390F35BF2E68CAF200F31C31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 63YBX7C8S7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GalleryApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.O2H.GalleryApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		390F35C02E68CAF200F31C31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 63YBX7C8S7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GalleryApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.O2H.GalleryApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		390F35A52E68CAF100F31C31 /* Build configuration list for PBXProject "GalleryApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				390F35BC2E68CAF200F31C31 /* Debug */,
+				390F35BD2E68CAF200F31C31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		390F35BE2E68CAF200F31C31 /* Build configuration list for PBXNativeTarget "GalleryApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				390F35BF2E68CAF200F31C31 /* Debug */,
+				390F35C02E68CAF200F31C31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3970BB7C2E68D5060035CA58 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3970BB7D2E68D5060035CA58 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3970BB7C2E68D5060035CA58 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		3970BB7F2E68D5060035CA58 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3970BB7C2E68D5060035CA58 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		39443D8C2E6988920010364F /* GalleryApp.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				39443D8D2E6988920010364F /* PhotoEntity.xcdatamodel */,
+			);
+			currentVersion = 39443D8D2E6988920010364F /* PhotoEntity.xcdatamodel */;
+			path = GalleryApp.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 390F35A22E68CAF100F31C31 /* Project object */;
+}
