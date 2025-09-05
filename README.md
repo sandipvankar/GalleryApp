@@ -27,4 +27,4 @@ Users can log in with Google, view a list of images/wallpapers online, and acces
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/GalleryApp.git
+git clone [https://github.com/yourusername/GalleryApp.git](https://github.com/sandipvankar/GalleryApp.git)
